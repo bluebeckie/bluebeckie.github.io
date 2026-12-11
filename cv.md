@@ -57,13 +57,13 @@ Managed two product engineering teams (direct reports) and the newly formed SRE 
 ### CRM Dev Manager
 **World Vision Taiwan** · Full-time · Oct 2020 – Aug 2024 (3 yrs 11 mos) · Taipei, Taiwan (Remote)
 
-Led the dev team that migrated the legacy on-prem monolithic CRM onto cloud-based Microsoft D365 microservices — recognized with the **2023 IDC Future Enterprise Award (Best in Future of Connectedness)** for the Child Sponsorship Relationship Cloud Management Platform, delivering 3× operational efficiency.
+Led the dev team that migrated the legacy on-prem monolithic CRM onto cloud-based Microsoft D365 microservices — recognized with the **2023 IDC Future Enterprise Award (Best in Future of Connectedness)** for the Child Sponsorship Relationship Cloud Management Platform.
 
 - Directed the transformation of a legacy on-prem monolithic CRM into a cloud-native microservices ecosystem on D365.
 - Established an enterprise-wide agile operating model, balancing cloud innovation initiatives with critical legacy system continuity.
 - Instituted a standardized SDLC framework integrating governance, version control, automated deployment pipelines, and environment isolation.
 - Orchestrated phased migration roadmaps aligned with business operations — zero-downtime cutovers across the multi-year program.
-- Reduced donor correspondence cycle time from 4 months → 1 month (–75%) and headcount by 40% through process redesign and automation.
+- Reduced donor correspondence cycle time from about 4 months to about 4 weeks (–75%), with fewer staff needed, through process redesign and automation.
 - Transformed the IT function from outsourced/reactive to a self-organizing 10-person engineering team with a consolidated tech stack (Vue/Node.js, Laravel/PHP, C#/D365) and OKR-driven delivery.
 
 ---

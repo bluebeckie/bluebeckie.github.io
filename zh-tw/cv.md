@@ -57,13 +57,13 @@ beckie@beckiefang.com ｜ [LinkedIn](https://www.linkedin.com/in/beckiefang) ｜
 ### CRM Dev Manager｜CRM 開發部經理
 **World Vision Taiwan** 台灣世界展望會 · 全職 · 2020/10 – 2024/08（3 年 11 個月）· 台北（Remote）
 
-帶領開發團隊將 legacy on-prem 單體 CRM 遷移至 Microsoft D365 雲端微服務架構——以「兒童資助關係雲端管理平台」獲頒 **2023 IDC Future Enterprise Award（未來連結創新獎）**，達成 3× 營運效率提升。
+帶領開發團隊將 legacy on-prem 單體 CRM 遷移至 Microsoft D365 雲端微服務架構——以「兒童資助關係雲端管理平台」獲頒 **2023 IDC Future Enterprise Award（未來連結創新獎）**。
 
 - 主導 legacy 單體 CRM 轉型為 D365 上的 cloud-native 微服務生態。
 - 建立全組織規模的敏捷營運模式，在雲端創新與既有系統維運間取得平衡。
 - 制定標準化 SDLC 框架：治理、版本控管、自動化部署 pipeline、環境隔離。
 - 規劃並執行分階段遷移 roadmap，配合業務節奏完成 zero-downtime 切換。
-- 透過流程再造 + 自動化，將捐款人通信週期從 4 個月縮至 1 個月（–75%），人力需求 –40%。
+- 透過流程再造 + 自動化，將捐款人通信週期從約 4 個月縮至約 4 週（–75%），所需人力也隨之減少。
 - 將原本依賴外包、反應式運作的 IT 職能，轉型為自組織 10 人工程團隊，技術棧整併為 Vue/Node.js、Laravel/PHP、C#/D365，導入 OKR 驅動交付。
 
 ---

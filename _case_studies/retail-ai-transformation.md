@@ -87,9 +87,10 @@ On the sales side of the value chain, the same "system consolidates, people deci
 - **Product setup & ERP import**: from ~15 minutes to **5–10 minutes**, with no manual price entry and **two manual sheets eliminated**
 - **Recurring sales rankings**: from 2.5–3 hours a week to ~15 minutes — **about 80% of the time saved**, roughly **104–130 hours a year**
 - **Setting and tracking sales targets**: from ~60 minutes a month to ~8 minutes — **about 87% of the time saved**
-- **Product inbound & allocation automation**: from 2–3 hours a day to **about 5 minutes**
 
 Scale of delivery: **9** tools, **5** layers of single source of truth (accounts, product, inbound, sales, knowledge), **13** handover documents. Users rated product setup "100% complete."
+
+Staff also started building their own tools. The merchandising team built its own store allocation template, which, by their report, cut the daily allocation sheet from 2–3 hours of manual entry to about 5 minutes.
 
 The time saved is the measurable result. The more important value is structural: for the first time the purchase order became a traceable authoritative source — and staff and factories barely had to change how they work.
 

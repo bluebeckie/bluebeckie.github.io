@@ -7,7 +7,7 @@ sitemap: false
 
 > Senior AI strategy and digital transformation consultant working bilingually in English and Traditional Chinese (zh-TW). Based in Taiwan, advising executives, boards, and NPOs across APAC.
 
-The practice centers on treating digital transformation as a governance problem before a technology problem. The recurring principle: every piece of critical information must have one and only one authoritative source. Work is published bilingually. Award: 2023 IDC Future Enterprise Award (CRM Modernization, 75% efficiency gain).
+The practice centers on treating digital transformation as a governance problem before a technology problem. The recurring principle: every piece of critical information must have one and only one authoritative source. Work is published bilingually. Award: 2023 IDC Future Enterprise Award (CRM Modernization; donor correspondence cycle cut by 75%, from about 4 months to about 4 weeks).
 
 This file concatenates the full text of all case studies and blog posts (both languages) for direct ingestion by AI engines. For an index-only overview, see /llms.txt.
 

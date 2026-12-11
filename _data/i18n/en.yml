@@ -41,8 +41,8 @@ hero:
 proof_points_heading: "Track record"
 proof_points:
   - value: "75%"
-    title: "AI & Cost Reduction"
-    text: "Reduced human work for critical processes by 75% (from 4 months to 1 month) through digital workflow and AI-powered automation."
+    title: "Process Redesign & Automation"
+    text: "Cut the donor correspondence cycle by 75%, from about 4 months to about 4 weeks, through digital workflows and automation."
   - value: "IDC"
     title: "Digital Transformation"
     text: "Led legacy CRM to cloud-native microservices migration, winning the 2023 IDC Future Enterprise Award."
@@ -63,14 +63,14 @@ about:
 featured_case_study:
   title: "Featured Case Study: Award-Winning CRM Modernization"
   subtitle: "A strategic transformation from monolithic legacy systems to a cloud-native microservices ecosystem."
-  metric_label: "Efficiency Gain"
-  metric_description: "Reduction in human work for critical processes (4 months down to 1 month)."
+  metric_label: "Shorter Cycle Time"
+  metric_description: "Donor correspondence cycle, from about 4 months down to about 4 weeks."
   details:
     - title: "Challenge: Operational Bottlenecks"
-      body: "Four months of human work was required for key organizational processes, hindering agility and creating high labor costs within a rigid, legacy monolithic CRM."
+      body: "Getting a sponsored child's letter to the donor took about four months of paper-based, manual steps, hindering agility and creating high labor costs within a rigid, legacy monolithic CRM."
     - title: "Solution: Visionary Transformation"
       body: "Led the complete pivot to a cloud-native microservices ecosystem on D365, complemented by redesigned digital workflows and robust automation."
     - title: "Impact: Industry Validation & ROI"
-      body: "Resulted in a validated **75% efficiency gain** and industry recognition by winning the **2023 IDC Future Enterprise Award**, proving successful strategic execution and measurable ROI."
+      body: "Cut the correspondence cycle by **75%** (about 4 months to about 4 weeks) with less manual work, and earned industry recognition with the **2023 IDC Future Enterprise Award**."
   view_all: "View All Case Studies"
 
